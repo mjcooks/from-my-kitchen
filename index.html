@@ -10,6 +10,18 @@
 
 .recipe-list{display:grid;gap:28px}.recipe-card{min-width:0}.food{background:#eee8dc;object-fit:cover}.recipe-photo-placeholder{height:260px;background:#eee8dc;display:grid;place-items:center;color:var(--muted);font:13px Arial,sans-serif}.recipe-card[hidden]{display:none}.load-error{background:var(--paper);padding:24px;border:1px solid var(--line);border-radius:12px;color:var(--muted)}
 .search-wrap{max-width:1100px;margin:auto;padding:20px 6vw 0}#search{width:100%;padding:13px 20px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font:16px Arial,sans-serif}.hero[hidden]{display:none}
+.slideshow{position:relative;max-width:1100px;margin:0 auto 40px;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#eee8dc}
+.slideshow[hidden]{display:none}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.4s ease-in-out}
+.slide.active{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1);transition:transform 7s ease-out}
+.slide.active img{transform:scale(1.06)}
+.slide-caption{position:absolute;left:0;right:0;bottom:0;padding:50px 24px 20px;background:linear-gradient(transparent,rgba(0,0,0,.55));color:#fff;font:20px Georgia,serif}
+.dots{position:absolute;bottom:10px;left:0;right:0;display:flex;justify-content:center;gap:7px;flex-wrap:wrap}
+.dots button{width:9px;height:9px;padding:0;border-radius:50%;border:0;background:rgba(255,255,255,.5);cursor:pointer}
+.dots button[aria-current=true]{background:#fff}
+.slide-arrow{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.35);color:#fff;border:0;width:42px;height:42px;border-radius:50%;font-size:22px;cursor:pointer}
+.slide-arrow.prev{left:12px}.slide-arrow.next{right:12px}
 </style>
 </head>
 <body>
@@ -26,6 +38,7 @@ Good company.</h1><p class="intro" id="intro">A growing collection of the recipe
 <button type="button" data-category="dessert" aria-pressed="false">Dessert</button>
 </nav>
 <div class="empty-state" id="empty-state"><strong>More recipes coming soon</strong>This collection is growing. Check back for something delicious!</div>
+<div class="slideshow" id="slideshow" aria-label="Photos from the kitchen" hidden></div>
 <div class="recipe-list" id="recipe-list" aria-live="polite"></div>
 </main>
 <footer id="footer">Made with love, from my kitchen to yours.</footer>
@@ -35,6 +48,44 @@ const emptyState = document.getElementById("empty-state");
 let activeCategory = "all";
 let recipes = [];
 const search = document.getElementById("search");
+const slideshow = document.getElementById("slideshow");
+let slides = [], slideIndex = 0, slideTimer = null, slidesBuilt = false;
+function buildSlides() {
+  slideshow.replaceChildren();
+  slides = recipes.filter(r => r.image).map(r => ({src: r.image, title: r.title}));
+  slides.forEach((s, i) => {
+    const wrap = document.createElement("div");
+    wrap.className = "slide" + (i === 0 ? " active" : "");
+    const img = document.createElement("img");
+    img.src = s.src; img.alt = s.title || "Recipe photo";
+    if (i > 0) img.loading = "lazy";
+    wrap.appendChild(img);
+    if (s.title) addText(wrap, "div", "slide-caption", s.title);
+    slideshow.appendChild(wrap);
+  });
+  if (slides.length > 1) {
+    const prev = addText(slideshow, "button", "slide-arrow prev", "\u2039"); prev.setAttribute("aria-label", "Previous photo");
+    const next = addText(slideshow, "button", "slide-arrow next", "\u203A"); next.setAttribute("aria-label", "Next photo");
+    prev.addEventListener("click", () => { showSlide(slideIndex - 1); startSlides(); });
+    next.addEventListener("click", () => { showSlide(slideIndex + 1); startSlides(); });
+    const dots = addText(slideshow, "div", "dots", "");
+    slides.forEach((_, i) => {
+      const d = document.createElement("button");
+      d.setAttribute("aria-label", "Photo " + (i + 1));
+      d.addEventListener("click", () => { showSlide(i); startSlides(); });
+      dots.appendChild(d);
+    });
+  }
+  slideIndex = 0; showSlide(0);
+}
+function showSlide(i) {
+  if (!slides.length) return;
+  slideIndex = (i + slides.length) % slides.length;
+  slideshow.querySelectorAll(".slide").forEach((el, n) => el.classList.toggle("active", n === slideIndex));
+  slideshow.querySelectorAll(".dots button").forEach((el, n) => el.setAttribute("aria-current", String(n === slideIndex)));
+}
+function startSlides() { stopSlides(); if (slides.length > 1) slideTimer = setInterval(() => showSlide(slideIndex + 1), 5000); }
+function stopSlides() { if (slideTimer) clearInterval(slideTimer); slideTimer = null; }
 
 function addText(parent, tag, className, value) {
   const el = document.createElement(tag);
@@ -46,6 +97,10 @@ function addText(parent, tag, className, value) {
 function renderRecipes() {
   recipeList.replaceChildren();
   let visible = 0;
+  const isHome = activeCategory === "all" && !search.value.trim();
+  slideshow.hidden = !isHome || !slides.length;
+  if (isHome) { emptyState.classList.remove("visible"); startSlides(); return; }
+  stopSlides();
   const words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
   document.querySelector(".hero").hidden = words.length > 0 || activeCategory !== "all";
   recipes.forEach((recipe, index) => {
@@ -133,7 +188,7 @@ fetch("data/site.json", {cache: "no-cache"})
   .catch(() => {});
 fetch("data/recipes.json", {cache: "no-cache"})
   .then(response => { if (!response.ok) throw new Error("Recipe file could not be loaded"); return response.json(); })
-  .then(data => { recipes = Array.isArray(data) ? data : []; renderRecipes(); })
+  .then(data => { recipes = Array.isArray(data) ? data : []; buildSlides(); renderRecipes(); })
   .catch(() => {
     recipeList.replaceChildren();
     const message = document.createElement("div");
