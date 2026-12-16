@@ -99,10 +99,10 @@ function renderRecipes() {
   let visible = 0;
   const isHome = activeCategory === "all" && !search.value.trim();
   slideshow.hidden = !isHome || !slides.length;
+  document.querySelector(".hero").hidden = !isHome;
   if (isHome) { emptyState.classList.remove("visible"); startSlides(); return; }
   stopSlides();
   const words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
-  document.querySelector(".hero").hidden = words.length > 0 || activeCategory !== "all";
   recipes.forEach((recipe, index) => {
     if (words.length) {
       const text = [recipe.title, recipe.description, ...(recipe.ingredients || [])].join(" ").toLowerCase();
