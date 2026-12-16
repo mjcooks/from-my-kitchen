@@ -1,0 +1,67 @@
+[
+  {
+    "id": "orange-honey-japanese-bbq-chicken",
+    "title": "Orange-Honey Japanese BBQ Chicken & Rice Noodle Stir-Fry",
+    "category": "dinner",
+    "description": "Seared chicken thighs marinated in soy, fresh orange juice and honey, served over saucy rice noodles with broccoli, peppers, carrots and onion.",
+    "image": "",
+    "meta": [
+      "Rice noodles",
+      "Chicken thighs",
+      "Sesame finish"
+    ],
+    "ingredients": [
+      "Boneless, skinless chicken thighs",
+      "Soy sauce",
+      "Fresh-squeezed orange juice, plus extra for the vegetables",
+      "Honey",
+      "Garlic powder",
+      "Black pepper",
+      "1 large onion, thinly sliced",
+      "1 red bell pepper, thinly sliced",
+      "1 yellow bell pepper, thinly sliced",
+      "1 large head broccoli, cut into florets",
+      "1 large carrot, shredded",
+      "Japanese barbecue sauce",
+      "Rice noodles",
+      "A small splash of chicken stock",
+      "Cornstarch, to thicken the sauce",
+      "Sesame seeds, for topping"
+    ],
+    "note": "The original cooking notes didn't include exact quantities for most ingredients, so this recipe keeps those flexible instead of guessing. Adjust the soy sauce, orange juice, barbecue sauce and vegetables to the amount you're making.",
+    "steps": [
+      {
+        "title": "Marinate the chicken",
+        "instruction": "Place the boneless, skinless chicken thighs in soy sauce, fresh-squeezed orange juice and about 2 tablespoons of honey. Add a little garlic powder and black pepper. The original notes describe using roughly three parts soy sauce to the orange juice; adjust to taste."
+      },
+      {
+        "title": "Sear, then bake",
+        "instruction": "Brown or sear both sides of the chicken thighs in a frying pan. Move them to a baking sheet and finish cooking in the oven until fully cooked through. Check that the thickest part reaches 165°F."
+      },
+      {
+        "title": "Cook the vegetables",
+        "instruction": "In the same frying pan, cook the thinly sliced onion, red and yellow bell peppers and broccoli until slightly softened. Add Japanese barbecue sauce and a small splash of chicken stock, then let it cook together briefly."
+      },
+      {
+        "title": "Boil the noodles",
+        "instruction": "In a separate pot, cook the rice noodles according to the package directions. Drain them when ready."
+      },
+      {
+        "title": "Add the carrots and orange",
+        "instruction": "While the noodles drain, add the shredded carrot to the vegetables along with more freshly squeezed orange juice."
+      },
+      {
+        "title": "Thicken the sauce",
+        "instruction": "Stir cornstarch into the vegetable mixture to thicken the sauce, allowing it to cook until it reaches the consistency you like."
+      },
+      {
+        "title": "Bring it all together",
+        "instruction": "Return the cooked rice noodles to the pot. Add the vegetables and sauce and mix everything together."
+      },
+      {
+        "title": "Plate and finish",
+        "instruction": "Spoon the noodle and vegetable mixture into shallow bowls. Lay a whole cooked chicken thigh on top. Add a little more sauce over the chicken and finish with sesame seeds."
+      }
+    ]
+  }
+]
