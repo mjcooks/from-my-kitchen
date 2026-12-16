@@ -1,19 +1,18 @@
 [
   {
-    "id": "orange-honey-japanese-bbq-chicken",
-    "title": "Orange-Honey Japanese BBQ Chicken & Rice Noodle Stir-Fry",
+    "title": "Japanese BBQ Chicken Stir-Fry",
     "category": "dinner",
-    "description": "Seared chicken thighs marinated in soy, fresh orange juice and honey, served over saucy rice noodles with broccoli, peppers, carrots and onion.",
-    "image": "/from-my-kitchen/uploads/bbq-chicken.jpg",
+    "description": "Seared chicken thighs marinated in soy, fresh squeezed orange juice, and honey, served over saucy rice noodles with broccoli, peppers, carrots and onion.",
+    "image": "/from-my-kitchen/uploads/IMG_2068.jpeg",
     "meta": [
       "Rice noodles",
       "Chicken thighs",
       "Sesame finish"
     ],
     "ingredients": [
-      "Boneless, skinless chicken thighs",
+      "4 Boneless, skinless chicken thighs",
       "Soy sauce",
-      "Fresh-squeezed orange juice, plus extra for the vegetables",
+      "Fresh-squeezed orange juice",
       "Honey",
       "Garlic powder",
       "Black pepper",
@@ -28,19 +27,18 @@
       "Cornstarch, to thicken the sauce",
       "Sesame seeds, for topping"
     ],
-    "note": "The original cooking notes didn't include exact quantities for most ingredients, so this recipe keeps those flexible instead of guessing. Adjust the soy sauce, orange juice, barbecue sauce and vegetables to the amount you're making.",
     "steps": [
       {
         "title": "Marinate the chicken",
-        "instruction": "Place the boneless, skinless chicken thighs in soy sauce, fresh-squeezed orange juice and about 2 tablespoons of honey. Add a little garlic powder and black pepper. The original notes describe using roughly three parts soy sauce to the orange juice; adjust to taste."
+        "instruction": "Place the boneless, skinless chicken thighs in 1/2 cup of soy sauce, 1 fresh-squeezed orange and a little honey. Add a teaspoon of garlic powder and black pepper. "
       },
       {
         "title": "Sear, then bake",
-        "instruction": "Brown or sear both sides of the chicken thighs in a frying pan. Move them to a baking sheet and finish cooking in the oven until fully cooked through. Check that the thickest part reaches 165\u00b0F."
+        "instruction": "Brown or sear both sides of the chicken thighs in a frying pan. Move them to a baking sheet and finish cooking in the oven until fully cooked through. Check that the thickest part reaches 165°F."
       },
       {
         "title": "Cook the vegetables",
-        "instruction": "In the same frying pan, cook the thinly sliced onion, red and yellow bell peppers and broccoli until slightly softened. Add Japanese barbecue sauce and a small splash of chicken stock, then let it cook together briefly."
+        "instruction": "In the same frying pan, cook the thinly sliced onion, red and yellow bell peppers and broccoli until slightly softened. Add a splash of chicken stock to help deglaze the pan, if needed. About 2 minutes before the vegetables are cooked add Japanese barbecue sauce."
       },
       {
         "title": "Boil the noodles",
@@ -48,11 +46,11 @@
       },
       {
         "title": "Add the carrots and orange",
-        "instruction": "While the noodles drain, add the shredded carrot to the vegetables along with more freshly squeezed orange juice."
+        "instruction": "While the noodles drain, add the shredded carrots to the vegetables along with more freshly squeezed orange juice. Cook for another couple of minutes."
       },
       {
         "title": "Thicken the sauce",
-        "instruction": "Stir cornstarch into the vegetable mixture to thicken the sauce, allowing it to cook until it reaches the consistency you like."
+        "instruction": "Stir cornstarch into the vegetable mixture, allowing it to cook until it reaches the consistency you like."
       },
       {
         "title": "Bring it all together",
@@ -60,8 +58,12 @@
       },
       {
         "title": "Plate and finish",
-        "instruction": "Spoon the noodle and vegetable mixture into shallow bowls. Lay a whole cooked chicken thigh on top. Add a little more sauce over the chicken and finish with sesame seeds."
+        "instruction": "Spoon the noodle and vegetable mixture into shallow bowls. Lay a chicken thigh on top. Add a little more sauce over the chicken and finish with sesame seeds."
       }
     ]
+  },
+  {
+    "title": "Sausage Pancake Muffins",
+    "category": "breakfast"
   }
 ]
