@@ -106,5 +106,44 @@
         "instruction": "Once the egg noodles are cooked most of the liquid should be absorbed. If the sauce is looking too liquid add a cornstarch slurry to thicken. Remove the pot from the heat and add in and stir the sour cream tuntil combined. Add fresh parsley to garnish and enjoy."
       }
     ]
+  },
+  {
+    "title": "Chili",
+    "category": "dinner",
+    "description": "Loaded with flavor, perfectly seasoned, and even better the next day!",
+    "ingredients": [
+      "3 pounds ground beef ",
+      "28 oz can of crushed San Marzano tomatoes ",
+      "1 can of black beans (rinsed and drained) ",
+      "1 can of kidney beans (rinsed and drained) ",
+      "1 Can of chipotle peppers in adobo sauce ",
+      "1 can of tomato paste ",
+      "2 medium onions, diced ",
+      "8 cloves of garlic, minced ",
+      "4 tbsp brown sugar ",
+      "3 tbsp chili powder",
+      "1 tsp cumin ",
+      "4 bay leaves ",
+      "2.5 cups beef broth ",
+      "1 tsp salt "
+    ],
+    "steps": [
+      {
+        "title": "Add ingredients to a pot",
+        "instruction": "In a large pot add the black beans, kidney beans, crushed tomatoes, chipotle peppers, tomato paste, garlic, all seasonings, and beef broth. Do not heat yet. "
+      },
+      {
+        "title": "Cook the meat",
+        "instruction": "In a separate pan with a small amount of oil, cook 1 pound of ground beef along with 1/3 of the diced onions.  When browned add add the beef and onions until the large pot. Repeat this step 2 more times until all the beef and onions are cooked and in the large pot. "
+      },
+      {
+        "title": "Heat the pot ",
+        "instruction": "Once the meat and onions are added to the pot turn the burner to high. Stir occasionally until it has come to a boil. Once boiling turn the heat down and simmer for at least 1.5 hours (the more patience you have the better). "
+      },
+      {
+        "title": "Serve",
+        "instruction": "Once you can't wait any longer serve the chili in a bowl over rice, on its own, with cheese and sour cream, with a cinnamon roll on the side, or however you will enjoy it most. "
+      }
+    ]
   }
 ]
