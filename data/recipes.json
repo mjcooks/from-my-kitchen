@@ -113,7 +113,7 @@
     "description": "Loaded with flavor, perfectly seasoned, and even better the next day!",
     "ingredients": [
       "3 pounds ground beef ",
-      "28 oz can of crushed San Marzano tomatoes ",
+      "1 28 oz can of crushed San Marzano tomatoes ",
       "1 can of black beans (rinsed and drained) ",
       "1 can of kidney beans (rinsed and drained) ",
       "1 Can of chipotle peppers in adobo sauce ",
@@ -143,6 +143,56 @@
       {
         "title": "Serve",
         "instruction": "Once you can't wait any longer serve the chili in a bowl over rice, on its own, with cheese and sour cream, with a cinnamon roll on the side, or however you will enjoy it most. "
+      }
+    ]
+  },
+  {
+    "title": "Sausage Tortellini Soup ",
+    "category": "dinner",
+    "description": "A rich, comforting soup filled with savory Italian sausage, cheese-filled tortellini, and flavorful broth.",
+    "ingredients": [
+      "1 pound sweet Italian sausage",
+      "1 pound hot Italian sausage ",
+      "8 cloves of garlic, minced ",
+      "1 onion ",
+      "1 red bell pepper, diced",
+      "1 orange bell pepper, diced ",
+      "4 tbsp butter ",
+      "4 tbsp flour ",
+      "4 tbsp tomato paste ",
+      "15 oz crushed tomatoes ",
+      "6 cups chicken broth ",
+      "1/2 cup milk",
+      "salt and pepper to taste",
+      "1 tsp garlic powder",
+      "1 tsp onion powder ",
+      "2 tsp Italian seasoning",
+      "red pepper flakes ",
+      "2 1/2 cups 5 cheese tortellini ",
+      "2 big handfuls spinach ",
+      "1 cup mozzarella cheese",
+      "1/2 cup heavy cream"
+    ],
+    "steps": [
+      {
+        "title": "Brown the sausage",
+        "instruction": "In a large pot with a little bit of oil cook 2 pounds of Italian sausage until it is brown and crispy. Once cooked remove from the pot. "
+      },
+      {
+        "title": "Cook the vegetables",
+        "instruction": "Add 4 tbsp of butter to the same pot and then add in all of the vegetables. Cook for about 10 minutes or until they soften. Season with salt and pepper to taste. Once the vegetables are cooked add the tomato paste and cook for another few minutes, stirring occasionally."
+      },
+      {
+        "title": "Add flour",
+        "instruction": "Once the tomato paste has been cooked for a few minutes slowly add the flour to the mixture, stirring and cooking out the raw flour taste. Once all of the flour has been cooked for a couple of minutes add in the crushed tomatoes, chicken broth, milk, and the rest of the seasonings. Add the sausage back to the bot and bring to a boil."
+      },
+      {
+        "title": "Reduce the heat and simmer ",
+        "instruction": "Once boiling, reduce the heat to low and simmer for about 30 minutes. After simmering for 30 minutes add the tortellini to the pot along with the spinach. Cook for about 3 minutes or until the tortellini is cooked through. Once cooked through, add heavy cream and mozzarella cheese. "
+      },
+      {
+        "title": "Serve and enjoy",
+        "instruction": "Serve in a bowl on its own or with a piece of garlic bread on the side. "
       }
     ]
   }
