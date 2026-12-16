@@ -65,5 +65,45 @@
   {
     "title": "Sausage Pancake Muffins",
     "category": "breakfast"
+  },
+  {
+    "title": "Creamy Ground Beef Stroganoff ",
+    "category": "dinner",
+    "description": "A cozy classic with mushrooms, egg noodles, and a tangy sour cream sauce.",
+    "ingredients": [
+      "1 pound ground beef ",
+      "12 oz wide egg noodles",
+      "1 medium yellow onion ",
+      "4 garlic cloves, minced",
+      "8 one mushrooms, finely diced",
+      "2 cups beef broth ",
+      "3/4 cup sour cream ",
+      "1 tbsp Worcestershire sauce ",
+      "1 tsp stone ground dijon mustard ",
+      "salt and pepper to taste ",
+      "fresh parsley "
+    ],
+    "steps": [
+      {
+        "title": "Brown the beef ",
+        "instruction": "Heat a little olive oil in a large pot/dutch oven over medium-high heat. Brown the ground beef for 5-7 minutes or until cooked through. Remove and drain some of the grease. "
+      },
+      {
+        "title": "Get the vegetables started  ",
+        "instruction": "Reduce the heat to medium. Add diced onion and mushrooms and cook until onions are translucent and mushrooms are browned. Add the garlic and stir while cooking for another minute to prevent the garlic from burning. "
+      },
+      {
+        "title": "Add the beef",
+        "instruction": "Add the browned ground beef back to the pot with the vegetables followed by the Worcestershire sauce and mustard. Stir while cooking for another minute.  "
+      },
+      {
+        "title": "Add the egg noodles",
+        "instruction": "To the same pot add in egg noodles followed by the chicken broth until the noodles are almost fully covered. Add a lid and simmer until the egg noodles are cooked through. "
+      },
+      {
+        "title": "Remove from heat",
+        "instruction": "Once the egg noodles are cooked most of the liquid should be absorbed. If the sauce is looking too liquid add a cornstarch slurry to thicken. Remove the pot from the heat and add in and stir the sour cream tuntil combined. Add fresh parsley to garnish and enjoy."
+      }
+    ]
   }
 ]
