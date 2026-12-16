@@ -1,10 +1,119 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Orange-honey Japanese barbecue chicken with rice noodles and stir-fried vegetables."><title>From My Kitchen | Sesame Orange Chicken Noodles</title>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Recipes made to be shared, from my kitchen to yours.">
+<title>From My Kitchen</title>
 <style>
+
 :root{--ink:#26342d;--muted:#68766d;--cream:#f8f5ed;--paper:#fffefa;--green:#536d58;--line:#e7e0d3;--orange:#c7794b}*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 Georgia,serif}header{padding:24px 6vw;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:15px}.brand{font-size:25px;font-weight:bold}.tag,.eyebrow,.category{font:11px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}.hero{max-width:1100px;margin:auto;padding:55px 6vw 32px}.eyebrow{color:var(--green)}h1{font-size:clamp(38px,7vw,66px);line-height:1.08;font-weight:normal;margin:12px 0}.intro{font-size:18px;color:var(--muted);max-width:650px}main{max-width:1100px;margin:auto;padding:12px 6vw 70px}.recipe{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}.food{width:100%;max-height:560px;object-fit:cover;display:block}.body{padding:clamp(22px,5vw,48px)}h2{font-size:34px;line-height:1.15;font-weight:normal;margin:8px 0 12px}.lede{color:var(--muted);font-size:17px}.meta{display:flex;gap:18px;flex-wrap:wrap;color:var(--green);font:12px Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em;margin:20px 0 28px}.cols{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:44px}h3{font-size:24px;font-weight:normal;margin:24px 0 8px;border-bottom:1px solid var(--line);padding-bottom:7px}ul,ol{padding-left:22px}li{padding:5px 0}.note{background:#f2eee4;padding:14px 17px;border-radius:8px;color:#5e695f;font:14px/1.55 Arial,sans-serif;margin:20px 0}.small{font-size:14px;color:var(--muted)}footer{text-align:center;border-top:1px solid var(--line);padding:25px;color:var(--muted);font:13px Arial,sans-serif}.category-nav{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 28px}.category-nav button{appearance:none;border:1px solid var(--line);background:var(--paper);color:var(--muted);border-radius:999px;padding:11px 19px;font:600 13px Arial,sans-serif;cursor:pointer;transition:.2s}.category-nav button:hover,.category-nav button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}.recipe-card[hidden]{display:none}.empty-state{display:none;background:var(--paper);border:1px dashed var(--line);border-radius:14px;text-align:center;padding:42px 20px;color:var(--muted)}.empty-state.visible{display:block}.empty-state strong{display:block;color:var(--ink);font:normal 25px Georgia,serif;margin-bottom:8px}@media(max-width:700px){header{align-items:flex-start;flex-direction:column}.cols{grid-template-columns:1fr;gap:4px}.food{max-height:430px}.category-nav{gap:7px}.category-nav button{padding:10px 14px}}
-</style></head><body>
+
+.recipe-list{display:grid;gap:28px}.recipe-card{min-width:0}.food{background:#eee8dc;object-fit:cover}.recipe-photo-placeholder{height:260px;background:#eee8dc;display:grid;place-items:center;color:var(--muted);font:13px Arial,sans-serif}.recipe-card[hidden]{display:none}.load-error{background:var(--paper);padding:24px;border:1px solid var(--line);border-radius:12px;color:var(--muted)}
+</style>
+</head>
+<body>
 <header><div class="brand">From My Kitchen</div><div class="tag">Recipes made to be shared</div></header>
 <section class="hero"><div class="eyebrow">A little something homemade</div><h1>Good food.<br>Good company.</h1><p class="intro">A growing collection of the recipes I make and love. Pull up a chair, find something delicious, and make it your own.</p></section>
-<main><nav class="category-nav" aria-label="Recipe categories"><button type="button" data-category="all" aria-pressed="true">All recipes</button><button type="button" data-category="breakfast" aria-pressed="false">Breakfast</button><button type="button" data-category="lunch" aria-pressed="false">Lunch</button><button type="button" data-category="dinner" aria-pressed="false">Dinner</button><button type="button" data-category="dessert" aria-pressed="false">Dessert</button></nav><div class="empty-state" id="empty-state"><strong>More recipes coming soon</strong>This collection is growing. Check back for something delicious!</div><article class="recipe recipe-card" data-category="dinner"><img class="food" src="data:image/jpeg;base64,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" alt="Orange-glazed chicken thigh over rice noodles and colorful vegetables, finished with sesame seeds"><div class="body"><div class="category">Dinner · From my kitchen</div><h2>Orange-Honey Japanese BBQ Chicken & Rice Noodle Stir-Fry</h2><p class="lede">Seared chicken thighs marinated in soy, fresh orange juice and honey, served over saucy rice noodles with broccoli, peppers, carrots and onion.</p><div class="meta"><span>Rice noodles</span><span>Chicken thighs</span><span>Sesame finish</span></div>
-<div class="cols"><section><h3>Ingredients</h3><ul><li>Boneless, skinless chicken thighs</li><li>Soy sauce</li><li>Fresh-squeezed orange juice, plus extra for the vegetables</li><li>Honey</li><li>Garlic powder</li><li>Black pepper</li><li>1 large onion, thinly sliced</li><li>1 red bell pepper, thinly sliced</li><li>1 yellow bell pepper, thinly sliced</li><li>Broccoli</li><li>1 large carrot, shredded</li><li>Japanese barbecue sauce</li><li>Rice noodles</li><li>Cornstarch, to thicken the sauce</li><li>Sesame seeds, for topping</li></ul><div class="note"><strong>A note on amounts:</strong> The original cooking notes didn't include exact quantities for most ingredients, so this recipe keeps those flexible instead of guessing. Adjust the soy sauce, orange juice, barbecue sauce and vegetables to the amount you're making.</div></section>
-<section><h3>How to make it</h3><ol><li><strong>Marinate the chicken.</strong> Place the boneless, skinless chicken thighs in soy sauce, fresh-squeezed orange juice and about 2 tablespoons of honey. Add a little garlic powder and black pepper. The original notes describe using roughly three parts soy sauce to the orange juice; adjust to taste.</li><li><strong>Sear, then bake.</strong> Brown or sear both sides of the chicken thighs in a frying pan. Move them to a baking sheet and finish cooking in the oven until fully cooked through. Check that the thickest part reaches 165°F.</li><li><strong>Cook the vegetables.</strong> In the same frying pan, cook the thinly sliced onion, both bell peppers and broccoli until slightly softened. Add Japanese barbecue sauce and let it cook together for a little bit.</li><li><strong>Boil the noodles.</strong> In a separate pot, cook the rice noodles according to the package directions. Drain them when ready.</li><li><strong>Add the carrots and orange.</strong> While the noodles drain, add the shredded carrots to the vegetables along with more freshly squeezed orange juice.</li><li><strong>Thicken the sauce.</strong> Stir cornstarch into the vegetable mixture to thicken the sauce, allowing it to cook until it reaches the consistency you like.</li><li><strong>Bring it all together.</strong> Return the cooked rice noodles to the pot. Add the vegetables and sauce and mix everything together.</li><li><strong>Plate and finish.</strong> Spoon the noodle and vegetable mixture into shallow bowls. Lay a whole cooked chicken thigh on top. Add a little more sauce over the chicken and finish with sesame seeds.</li></ol><p class="small">Serve warm and enjoy!</p></section></div></div></article></main><footer>Made with love, from my kitchen to yours.</footer><script>const categoryButtons=document.querySelectorAll('.category-nav button');const recipeCards=document.querySelectorAll('.recipe-card');const emptyState=document.getElementById('empty-state');categoryButtons.forEach(button=>{button.addEventListener('click',()=>{const selected=button.dataset.category;categoryButtons.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));let visibleCount=0;recipeCards.forEach(card=>{const show=selected==='all'||card.dataset.category===selected;card.hidden=!show;if(show)visibleCount++;});emptyState.classList.toggle('visible',visibleCount===0);});});</script></body></html>
+<main>
+<nav class="category-nav" aria-label="Recipe categories">
+<button type="button" data-category="all" aria-pressed="true">All recipes</button>
+<button type="button" data-category="breakfast" aria-pressed="false">Breakfast</button>
+<button type="button" data-category="lunch" aria-pressed="false">Lunch</button>
+<button type="button" data-category="dinner" aria-pressed="false">Dinner</button>
+<button type="button" data-category="dessert" aria-pressed="false">Dessert</button>
+</nav>
+<div class="empty-state" id="empty-state"><strong>More recipes coming soon</strong>This collection is growing. Check back for something delicious!</div>
+<div class="recipe-list" id="recipe-list" aria-live="polite"></div>
+</main>
+<footer>Made with love, from my kitchen to yours.</footer>
+<script>
+const LEGACY_PHOTO = "data:image/jpeg;base64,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";
+const recipeList = document.getElementById("recipe-list");
+const emptyState = document.getElementById("empty-state");
+let activeCategory = "all";
+let recipes = [];
+
+function addText(parent, tag, className, value) {
+  const el = document.createElement(tag);
+  if (className) el.className = className;
+  el.textContent = value || "";
+  parent.appendChild(el);
+  return el;
+}
+function renderRecipes() {
+  recipeList.replaceChildren();
+  let visible = 0;
+  recipes.forEach((recipe, index) => {
+    if (activeCategory !== "all" && recipe.category !== activeCategory) return;
+    visible++;
+    const card = document.createElement("article");
+    card.className = "recipe recipe-card";
+    card.dataset.category = recipe.category || "";
+    const photoSrc = recipe.image || (index === 0 ? LEGACY_PHOTO : "");
+    if (photoSrc) {
+      const img = document.createElement("img");
+      img.className = "food";
+      img.src = photoSrc;
+      img.alt = recipe.title ? recipe.title + " finished dish" : "Finished recipe";
+      card.appendChild(img);
+    } else {
+      addText(card, "div", "recipe-photo-placeholder", "Add a recipe photo in the editor");
+    }
+    const body = document.createElement("div");
+    body.className = "body";
+    addText(body, "div", "category", (recipe.category || "Recipe") + " · From my kitchen");
+    addText(body, "h2", "", recipe.title);
+    addText(body, "p", "lede", recipe.description);
+    if (Array.isArray(recipe.meta) && recipe.meta.length) {
+      const meta = addText(body, "div", "meta", "");
+      recipe.meta.forEach(item => addText(meta, "span", "", item));
+    }
+    const cols = document.createElement("div");
+    cols.className = "cols";
+    const ingredientsSection = document.createElement("section");
+    addText(ingredientsSection, "h3", "", "Ingredients");
+    const ingredients = document.createElement("ul");
+    (recipe.ingredients || []).forEach(item => addText(ingredients, "li", "", item));
+    ingredientsSection.appendChild(ingredients);
+    if (recipe.note) addText(ingredientsSection, "div", "note", recipe.note);
+    const directionsSection = document.createElement("section");
+    addText(directionsSection, "h3", "", "How to make it");
+    const directions = document.createElement("ol");
+    (recipe.steps || []).forEach(step => {
+      const li = document.createElement("li");
+      const strong = document.createElement("strong");
+      strong.textContent = (step.title || "Step") + ". ";
+      li.appendChild(strong);
+      li.appendChild(document.createTextNode(step.instruction || ""));
+      directions.appendChild(li);
+    });
+    directionsSection.appendChild(directions);
+    addText(directionsSection, "p", "small", "Serve warm and enjoy!");
+    cols.append(ingredientsSection, directionsSection);
+    body.appendChild(cols);
+    card.appendChild(body);
+    recipeList.appendChild(card);
+  });
+  emptyState.classList.toggle("visible", visible === 0);
+}
+document.querySelectorAll(".category-nav button").forEach(button => {
+  button.addEventListener("click", () => {
+    activeCategory = button.dataset.category;
+    document.querySelectorAll(".category-nav button").forEach(item =>
+      item.setAttribute("aria-pressed", String(item === button)));
+    renderRecipes();
+  });
+});
+fetch("data/recipes.json")
+  .then(response => { if (!response.ok) throw new Error("Recipe file could not be loaded"); return response.json(); })
+  .then(data => { recipes = Array.isArray(data) ? data : []; renderRecipes(); })
+  .catch(() => {
+    recipeList.replaceChildren();
+    const message = document.createElement("div");
+    message.className = "load-error";
+    message.textContent = "Recipes couldn't be loaded just now. Please refresh the page in a moment.";
+    recipeList.appendChild(message);
+  });
+</script>
+</body>
+</html>
