@@ -22,7 +22,7 @@ content:
             - lunch
             - dinner
             - dessert
-            -sides/sauces
+            - sides/sauces
       - name: description
         label: Short description
         type: text
