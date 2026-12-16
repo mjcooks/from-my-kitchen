@@ -9,15 +9,17 @@
 :root{--ink:#26342d;--muted:#68766d;--cream:#f8f5ed;--paper:#fffefa;--green:#536d58;--line:#e7e0d3;--orange:#c7794b}*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 Georgia,serif}header{padding:24px 6vw;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:15px}.brand{font-size:25px;font-weight:bold}.tag,.eyebrow,.category{font:11px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}.hero{max-width:1100px;margin:auto;padding:55px 6vw 32px}.eyebrow{color:var(--green)}h1{font-size:clamp(38px,7vw,66px);line-height:1.08;font-weight:normal;margin:12px 0}.intro{font-size:18px;color:var(--muted);max-width:650px}main{max-width:1100px;margin:auto;padding:12px 6vw 70px}.recipe{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}.food{width:100%;max-height:560px;object-fit:cover;display:block}.body{padding:clamp(22px,5vw,48px)}h2{font-size:34px;line-height:1.15;font-weight:normal;margin:8px 0 12px}.lede{color:var(--muted);font-size:17px}.meta{display:flex;gap:18px;flex-wrap:wrap;color:var(--green);font:12px Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em;margin:20px 0 28px}.cols{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:44px}h3{font-size:24px;font-weight:normal;margin:24px 0 8px;border-bottom:1px solid var(--line);padding-bottom:7px}ul,ol{padding-left:22px}li{padding:5px 0}.note{background:#f2eee4;padding:14px 17px;border-radius:8px;color:#5e695f;font:14px/1.55 Arial,sans-serif;margin:20px 0}.small{font-size:14px;color:var(--muted)}footer{text-align:center;border-top:1px solid var(--line);padding:25px;color:var(--muted);font:13px Arial,sans-serif}.category-nav{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0 28px}.category-nav button{appearance:none;border:1px solid var(--line);background:var(--paper);color:var(--muted);border-radius:999px;padding:11px 19px;font:600 13px Arial,sans-serif;cursor:pointer;transition:.2s}.category-nav button:hover,.category-nav button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}.recipe-card[hidden]{display:none}.empty-state{display:none;background:var(--paper);border:1px dashed var(--line);border-radius:14px;text-align:center;padding:42px 20px;color:var(--muted)}.empty-state.visible{display:block}.empty-state strong{display:block;color:var(--ink);font:normal 25px Georgia,serif;margin-bottom:8px}@media(max-width:700px){header{align-items:flex-start;flex-direction:column}.cols{grid-template-columns:1fr;gap:4px}.food{max-height:430px}.category-nav{gap:7px}.category-nav button{padding:10px 14px}}
 
 .recipe-list{display:grid;gap:28px}.recipe-card{min-width:0}.food{background:#eee8dc;object-fit:cover}.recipe-photo-placeholder{height:260px;background:#eee8dc;display:grid;place-items:center;color:var(--muted);font:13px Arial,sans-serif}.recipe-card[hidden]{display:none}.load-error{background:var(--paper);padding:24px;border:1px solid var(--line);border-radius:12px;color:var(--muted)}
+.search-wrap{max-width:1100px;margin:auto;padding:20px 6vw 0}#search{width:100%;padding:13px 20px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink);font:16px Arial,sans-serif}.hero[hidden]{display:none}
 </style>
 </head>
 <body>
 <header><div class="brand" id="brand">From My Kitchen</div><div class="tag" id="tagline">Recipes made to be shared</div></header>
+<div class="search-wrap"><input type="search" id="search" placeholder="Search recipes or ingredients" aria-label="Search recipes or ingredients"></div>
 <section class="hero"><div class="eyebrow" id="eyebrow">A little something homemade</div><h1 id="headline" style="white-space:pre-line">Good food.
 Good company.</h1><p class="intro" id="intro">A growing collection of the recipes I make and love. Pull up a chair, find something delicious, and make it your own.</p></section>
 <main>
 <nav class="category-nav" aria-label="Recipe categories">
-<button type="button" data-category="all" aria-pressed="true">All recipes</button>
+<button type="button" data-category="all" aria-pressed="true">Home</button>
 <button type="button" data-category="breakfast" aria-pressed="false">Breakfast</button>
 <button type="button" data-category="lunch" aria-pressed="false">Lunch</button>
 <button type="button" data-category="dinner" aria-pressed="false">Dinner</button>
@@ -32,6 +34,7 @@ const recipeList = document.getElementById("recipe-list");
 const emptyState = document.getElementById("empty-state");
 let activeCategory = "all";
 let recipes = [];
+const search = document.getElementById("search");
 
 function addText(parent, tag, className, value) {
   const el = document.createElement(tag);
@@ -43,8 +46,13 @@ function addText(parent, tag, className, value) {
 function renderRecipes() {
   recipeList.replaceChildren();
   let visible = 0;
+  const words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
+  document.querySelector(".hero").hidden = words.length > 0 || activeCategory !== "all";
   recipes.forEach((recipe, index) => {
-    if (activeCategory !== "all" && recipe.category !== activeCategory) return;
+    if (words.length) {
+      const text = [recipe.title, recipe.description, ...(recipe.ingredients || [])].join(" ").toLowerCase();
+      if (!words.every(word => text.includes(word))) return;
+    } else if (activeCategory !== "all" && recipe.category !== activeCategory) return;
     visible++;
     const card = document.createElement("article");
     card.className = "recipe recipe-card";
@@ -92,15 +100,26 @@ function renderRecipes() {
     card.appendChild(body);
     recipeList.appendChild(card);
   });
+  emptyState.querySelector("strong").textContent = words.length ? "No matches" : "More recipes coming soon";
+  emptyState.lastChild.textContent = words.length ? "Try a different recipe name or ingredient." : "This collection is growing. Check back for something delicious!";
   emptyState.classList.toggle("visible", visible === 0);
 }
 document.querySelectorAll(".category-nav button").forEach(button => {
   button.addEventListener("click", () => {
     activeCategory = button.dataset.category;
+    search.value = "";
     document.querySelectorAll(".category-nav button").forEach(item =>
       item.setAttribute("aria-pressed", String(item === button)));
     renderRecipes();
   });
+});
+search.addEventListener("input", () => {
+  if (search.value) {
+    activeCategory = "all";
+    document.querySelectorAll(".category-nav button").forEach(item =>
+      item.setAttribute("aria-pressed", String(item.dataset.category === "all")));
+  }
+  renderRecipes();
 });
 fetch("data/site.json", {cache: "no-cache"})
   .then(r => r.json())
