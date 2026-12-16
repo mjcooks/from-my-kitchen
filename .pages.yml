@@ -1,0 +1,60 @@
+media:
+  input: uploads
+  output: /from-my-kitchen/uploads
+
+content:
+  - name: recipes
+    label: Recipes
+    type: file
+    path: data/recipes.json
+    list: true
+    fields:
+      - name: id
+        label: Recipe ID
+        type: string
+        required: true
+      - name: title
+        label: Recipe name
+        type: string
+        required: true
+      - name: category
+        label: Category
+        type: select
+        options:
+          values:
+            - breakfast
+            - lunch
+            - dinner
+            - dessert
+      - name: description
+        label: Short description
+        type: text
+      - name: image
+        label: Recipe photo
+        type: image
+      - name: meta
+        label: Quick details
+        type: string
+        list: true
+      - name: ingredients
+        label: Ingredients
+        type: string
+        list: true
+      - name: note
+        label: Recipe note
+        type: text
+      - name: steps
+        label: Directions
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Step heading
+            type: string
+          - name: instruction
+            label: Instructions
+            type: text
+
+settings:
+  content:
+    merge: true
