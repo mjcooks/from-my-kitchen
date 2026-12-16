@@ -9,10 +9,6 @@ content:
     path: data/recipes.json
     list: true
     fields:
-      - name: id
-        label: Recipe ID
-        type: string
-        required: true
       - name: title
         label: Recipe name
         type: string
@@ -54,6 +50,29 @@ content:
           - name: instruction
             label: Instructions
             type: text
+  - name: site
+    label: Site text
+    type: file
+    path: data/site.json
+    fields:
+      - name: brand
+        label: Site name
+        type: string
+      - name: tagline
+        label: Tagline
+        type: string
+      - name: eyebrow
+        label: Small heading
+        type: string
+      - name: headline
+        label: Big headline
+        type: text
+      - name: intro
+        label: Introduction
+        type: text
+      - name: footer
+        label: Footer
+        type: string
 
 settings:
   content:
