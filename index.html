@@ -214,6 +214,9 @@ function drawBasket() {
     try {
       if (navigator.share) await navigator.share({text});
       else { await navigator.clipboard.writeText(text); send.textContent = "Copied!"; }
+      chosen.forEach(r => uncheck(r.title));
+      basket.querySelectorAll("input").forEach(b => b.checked = false);
+      renderRecipes();
     } catch (e) { if (e.name !== "AbortError") send.textContent = "Couldn\u2019t share. Try again"; }
   });
   addText(row, "button", "pill", "Clear list").addEventListener("click", () => { picked = []; savePicked(); drawBasket(); renderRecipes(); });
@@ -223,6 +226,23 @@ basketOpen.addEventListener("click", () => {
   if (!basket.hidden) drawBasket();
 });
 savePicked();
+function uncheck(title) { try { localStorage.removeItem("have:" + title); } catch (e) {} }
+const LASTS = 12 * 60 * 60 * 1000;
+function expireChecks() {
+  try {
+    if (Date.now() - Number(localStorage.getItem("checkedAt")) < LASTS) return false;
+    const old = Object.keys(localStorage).filter(k => k.startsWith("have:"));
+    old.forEach(k => localStorage.removeItem(k));
+    return old.length > 0;
+  } catch (e) { return false; }
+}
+expireChecks();
+document.addEventListener("change", e => {
+  if (e.target.type === "checkbox") try { localStorage.setItem("checkedAt", Date.now()); } catch (err) {}
+}, true);
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden && expireChecks()) { renderRecipes(); if (!basket.hidden) drawBasket(); }
+});
 function renderRecipes() {
   recipeList.replaceChildren();
   let visible = 0;
@@ -334,6 +354,8 @@ function renderRecipes() {
         try {
           if (navigator.share) await navigator.share({text});
           else { await navigator.clipboard.writeText(text); send.textContent = "Copied! Paste into Notes"; }
+          boxes.forEach(b => b.checked = false);
+          uncheck(recipe.title);
         } catch (e) {
           if (e.name !== "AbortError") send.textContent = "Couldn\u2019t share. Try again";
         }
