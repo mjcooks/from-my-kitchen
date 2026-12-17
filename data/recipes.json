@@ -376,5 +376,134 @@
         "instruction": "Top with sour cream, tortilla chips and cilantro."
       }
     ]
+  },
+  {
+    "title": "Creamy Cajun Chicken Pasta",
+    "category": "dinner",
+    "description": "Seared Cajun-seasoned chicken over rigatoni tossed in a creamy tomato, spinach and Parmesan sauce.",
+    "meta": [
+      "Rigatoni pasta",
+      "Cajun chicken",
+      "Creamy Parmesan sauce"
+    ],
+    "ingredients": [
+      "Chicken:",
+      "2 large boneless, skinless chicken breasts, cut in half",
+      "2 tsp olive oil",
+      "2 tsp garlic powder",
+      "2 tsp onion powder",
+      "2 tsp Cajun seasoning",
+      "1 tsp oregano",
+      "1 tsp paprika",
+      "1 tsp cayenne powder (use more or less)",
+      "1 tsp salt",
+      "1/2 tsp tomato chicken bouillon (optional)",
+      "Pasta:",
+      "10 oz rigatoni pasta",
+      "1 1/2 cups heavy cream",
+      "4 tbsp unsalted butter",
+      "1/2 yellow onion, diced",
+      "1/2 red bell pepper, diced",
+      "6 garlic cloves, minced",
+      "2 tbsp tomato paste",
+      "1 cup spinach",
+      "1/2 cup Parmesan cheese, shredded",
+      "1/3 cup mozzarella, shredded",
+      "1 tsp red pepper flakes",
+      "1 tsp Cajun seasoning",
+      "1 tsp garlic powder",
+      "1 tsp oregano",
+      "1 tsp cayenne powder",
+      "Salt and pepper to taste",
+      "Garnish:",
+      "Parmesan cheese",
+      "Chopped parsley",
+      "Crushed red pepper flakes (optional)"
+    ],
+    "steps": [
+      {
+        "title": "Cook the pasta",
+        "instruction": "Bring a large pot of salted water to a boil. Cook the rigatoni until al dente. Drain and set aside."
+      },
+      {
+        "title": "Season the chicken",
+        "instruction": "Pat the chicken breasts dry, add the olive oil and coat both sides with the garlic powder, onion powder, Cajun seasoning, oregano, paprika, cayenne, salt and optional tomato chicken bouillon."
+      },
+      {
+        "title": "Sear the chicken",
+        "instruction": "Heat olive oil and butter in a large skillet over medium-high heat. Add the chicken and sear for 5–6 minutes per side, or until golden brown and cooked through (internal temperature 165°F). Remove from the skillet and let rest for 5 minutes before slicing thinly."
+      },
+      {
+        "title": "Cook the vegetables",
+        "instruction": "In the same skillet, add a bit more butter. Sauté the onions and bell peppers over medium heat until tender, about 4–5 minutes. Add the garlic and cook until fragrant."
+      },
+      {
+        "title": "Add the tomato paste",
+        "instruction": "Add the tomato paste and mix until well combined."
+      },
+      {
+        "title": "Make the creamy sauce",
+        "instruction": "Add the heavy cream to the skillet. Stir and bring to a gentle simmer. Add the Parmesan cheese, spinach and remaining pasta seasonings. Stir until smooth and slightly thickened, about 4–5 minutes."
+      },
+      {
+        "title": "Combine",
+        "instruction": "Add the cooked pasta to the sauce and toss to coat. Add the sliced chicken on top."
+      },
+      {
+        "title": "Garnish and serve",
+        "instruction": "Garnish with chopped parsley, extra Parmesan and a sprinkle of red pepper flakes if you like it spicy."
+      }
+    ]
+  },
+  {
+    "title": "Chocolate Chip Banana Bread",
+    "category": "dessert",
+    "description": "Moist banana bread made with ripe bananas, brown sugar, cinnamon and plenty of semi-sweet chocolate chips.",
+    "meta": [
+      "Makes 1 loaf",
+      "Chocolate chips"
+    ],
+    "note": "Use very ripe bananas for the best flavor. Don’t overmix the batter, as this can result in dense bread.",
+    "ingredients": [
+      "3 large ripe bananas, roughly mashed",
+      "8 tablespoons melted unsalted butter",
+      "1/2 cup granulated sugar",
+      "1/2 cup packed brown sugar",
+      "1 large egg, at room temperature",
+      "1 teaspoon vanilla extract",
+      "1 1/2 cups all-purpose flour",
+      "1 teaspoon baking soda",
+      "1 teaspoon cinnamon",
+      "Pinch of salt",
+      "1/2 cup semi-sweet chocolate chips",
+      "Additional chocolate chips, for topping",
+      "Chopped walnuts (optional)"
+    ],
+    "steps": [
+      {
+        "title": "Prepare the wet ingredients",
+        "instruction": "In a mixing bowl, mash the bananas until they’re well broken down. Add the cooled melted butter, brown sugar, granulated sugar, egg and vanilla extract. Whisk until well combined."
+      },
+      {
+        "title": "Prepare the dry ingredients",
+        "instruction": "Sift the all-purpose flour into a separate bowl. Add the baking soda, salt and cinnamon, then mix until well combined."
+      },
+      {
+        "title": "Combine the wet and dry ingredients",
+        "instruction": "Gradually add the dry ingredients to the wet ingredients and mix until a thick batter forms. Fold in the semi-sweet chocolate chips."
+      },
+      {
+        "title": "Prep the loaf pan",
+        "instruction": "Preheat the oven to 350°F. Line a loaf pan with parchment paper."
+      },
+      {
+        "title": "Bake",
+        "instruction": "Pour the batter into the prepared loaf pan and top with chopped walnuts and additional chocolate chips. Bake for 50–55 minutes, or until a toothpick inserted into the center comes out clean."
+      },
+      {
+        "title": "Cool and serve",
+        "instruction": "Allow the banana bread to cool before slicing and serving."
+      }
+    ]
   }
 ]
