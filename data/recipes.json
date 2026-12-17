@@ -187,6 +187,7 @@
     "category": "dinner",
     "description": "A rich, comforting soup filled with savory Italian sausage, cheese-filled tortellini, and flavorful broth.",
     "ingredients": [
+      "Soup:",
       "1 pound sweet Italian sausage",
       "1 pound hot Italian sausage ",
       "8 cloves of garlic, minced ",
@@ -199,15 +200,16 @@
       "15 oz crushed tomatoes ",
       "6 cups chicken broth ",
       "1/2 cup milk",
+      "2 1/2 cups 5 cheese tortellini ",
+      "2 big handfuls spinach ",
+      "1 cup mozzarella cheese",
+      "1/2 cup heavy cream",
+      "Seasoning:",
       "salt and pepper to taste",
       "1 tsp garlic powder",
       "1 tsp onion powder ",
       "2 tsp Italian seasoning",
-      "red pepper flakes ",
-      "2 1/2 cups 5 cheese tortellini ",
-      "2 big handfuls spinach ",
-      "1 cup mozzarella cheese",
-      "1/2 cup heavy cream"
+      "red pepper flakes "
     ],
     "steps": [
       {
