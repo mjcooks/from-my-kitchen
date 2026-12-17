@@ -43,6 +43,7 @@ header{background:#536d58;border-bottom:5px solid #c7794b}header,header *{color:
 /* card grows into recipe */
 ::view-transition-group(recipe),::view-transition-group(photo){animation-duration:.55s;animation-timing-function:cubic-bezier(.3,.8,.3,1)}
 ::view-transition-old(recipe),::view-transition-new(recipe),::view-transition-old(photo),::view-transition-new(photo){animation-duration:.55s;height:100%;width:100%;object-fit:cover;object-position:top;overflow:clip}
+li.group{list-style:none;margin:16px 0 6px -1.2em;font-weight:bold;color:#a9552a}li.group:first-child{margin-top:0}
 </style>
 </head>
 <body>
@@ -224,7 +225,11 @@ function renderRecipes() {
     const ingredientsSection = document.createElement("section");
     addText(ingredientsSection, "h3", "", "Ingredients");
     const ingredients = document.createElement("ul");
-    (recipe.ingredients || []).forEach(item => addText(ingredients, "li", "", item));
+    (recipe.ingredients || []).forEach(item => {
+      const text = String(item).trim();
+      if (text.endsWith(":")) addText(ingredients, "li", "group", text.slice(0, -1));
+      else addText(ingredients, "li", "", text);
+    });
     ingredientsSection.appendChild(ingredients);
     if (recipe.note) addText(ingredientsSection, "div", "note", recipe.note);
     const directionsSection = document.createElement("section");
