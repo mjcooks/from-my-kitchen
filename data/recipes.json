@@ -491,5 +491,172 @@
         "instruction": "Allow the banana bread to cool before slicing and serving."
       }
     ]
+  },
+  {
+    "title": "Seared Scallops with Tarragon Butter Sauce",
+    "category": "dinner",
+    "description": "Golden-seared sea scallops served with a delicate white wine, lemon and fresh tarragon butter sauce.",
+    "meta": [
+      "Yield: 4 servings"
+    ],
+    "note": "Be careful not to overheat the butter sauce, as it will cause the sauce to separate.",
+    "ingredients": [
+      "1 1/4 pounds sea scallops, tough side muscle removed",
+      "Kosher salt and freshly ground black pepper",
+      "1 tablespoon extra-virgin olive oil",
+      "1 tablespoon unsalted butter",
+      "2 teaspoons minced shallot",
+      "1/4 cup dry white wine (Pinot Grigio, Chardonnay, etc.)",
+      "1/4 cup white wine vinegar",
+      "2 tablespoons heavy whipping cream",
+      "1 tablespoon fresh lemon juice",
+      "1 tablespoon minced fresh tarragon"
+    ],
+    "steps": [
+      {
+        "title": "Prepare the scallops",
+        "instruction": "Pat the scallops dry with a paper towel and season with salt and pepper. Set a large skillet over medium-high heat and add the oil and butter. When the butter foams, add the scallops and cook, turning once, until golden-brown and cooked through, about 4 minutes total. Using tongs, transfer to a plate and loosely cover with foil to keep warm."
+      },
+      {
+        "title": "Make the tarragon butter sauce",
+        "instruction": "Return the skillet to the stove over medium heat. Add the shallots and cook until tender, about 2 minutes. Pour in the wine and vinegar and bring to a boil, using a silicone spatula to scrape up the brown bits. Cook until the liquid is reduced to a glaze, about 2 minutes. Pour in the cream and simmer until the sauce thickens, about 2 minutes. Add the lemon juice and tarragon, then taste and adjust seasoning with salt and pepper."
+      },
+      {
+        "title": "Serve",
+        "instruction": "Divide the scallops between 4 warmed dinner plates, ladle the sauce around them, and serve immediately."
+      }
+    ]
+  },
+  {
+    "title": "Saffron-Scented Risotto with Peas and Prosciutto",
+    "category": "dinner",
+    "description": "Creamy saffron risotto with sweet green peas, crisp prosciutto, Parmesan and fresh chives.",
+    "meta": [
+      "Yield: 4 servings"
+    ],
+    "ingredients": [
+      "6 to 8 cups low-sodium chicken broth",
+      "2 ounces sliced prosciutto, cut crosswise into 1/4-inch thick strips",
+      "3 tablespoons unsalted butter, divided",
+      "1/3 cup (about 2 medium) finely chopped shallots",
+      "1/2 teaspoon saffron threads",
+      "1 1/2 cups Arborio or Carnaroli rice",
+      "1/2 cup dry white wine (Pinot Grigio, Chardonnay, etc.)",
+      "Kosher salt",
+      "Freshly ground white pepper (optional)",
+      "1 cup frozen green peas, thawed",
+      "3/4 cup (1 1/2 ounces) finely grated Parmigiano-Reggiano cheese",
+      "2 tablespoons chopped fresh chives, for garnish",
+      "A splash of freshly squeezed lemon juice, for finishing"
+    ],
+    "steps": [
+      {
+        "title": "Heat the broth",
+        "instruction": "Pour the chicken broth into a large saucepan and bring to a boil over high heat. Reduce the heat to low, cover, and keep hot."
+      },
+      {
+        "title": "Crisp the prosciutto",
+        "instruction": "Set a straight-sided deep skillet or large saucepan over medium heat. Add the prosciutto and cook, stirring occasionally, until crispy, 4 to 5 minutes. Transfer the prosciutto to a plate and set aside."
+      },
+      {
+        "title": "Cook the shallots and rice",
+        "instruction": "Set the same pan over medium-high heat and add 2 tablespoons of butter. When the butter is melted and foaming subsides, add the shallots and cook, stirring frequently with a wooden spoon, until softened, 3 to 4 minutes. Add the saffron threads and cook for 1 minute. Add the rice and cook, stirring constantly, until evenly coated with butter and heated through, about 3 minutes. Add the wine and cook until it is almost evaporated, about 3 more minutes."
+      },
+      {
+        "title": "Add the broth gradually",
+        "instruction": "Adjust the heat to medium. Using a ladle, add about 1 cup of hot stock to the rice. Cook, stirring constantly with a wooden spoon, until the stock is almost fully absorbed. Add the remaining stock, 1/2 cup at a time, stirring constantly and adding more stock only after the previous addition has been absorbed, until the rice begins to pull away from the sides of the pan, 16 to 20 minutes."
+      },
+      {
+        "title": "Finish the risotto",
+        "instruction": "Adjust the heat so the rice simmers rapidly throughout the cooking. Use boiling water if all stock has been used and the rice requires more cooking time. The risotto is done when it is creamy and the grains are al dente. Taste and season with salt and, if using, white pepper. Remove from heat and stir in the remaining 1 tablespoon butter, peas and cheese. If the risotto is thick, use any leftover stock or water to thin as needed."
+      },
+      {
+        "title": "Serve",
+        "instruction": "Ladle the risotto into 4 warmed shallow serving bowls, finish with a splash of lemon juice, and garnish with prosciutto and chives. Serve immediately."
+      }
+    ]
+  },
+  {
+    "title": "Chocolate Soufflé with Salted Caramel Sauce",
+    "category": "dessert",
+    "description": "Rich dark chocolate soufflés with a light, airy center, served with salted caramel sauce and whipped cream.",
+    "meta": [
+      "Yield: 8 servings, 6-ounce ramekins"
+    ],
+    "note": "The soufflés can be prepared up to 24 hours in advance and held in the refrigerator before baking. The salted caramel sauce can also be made in advance.",
+    "ingredients": [
+      "7 tablespoons (1/2 ounce) unsalted butter, cut into 1/2-inch pieces, plus extra for preparing soufflé dishes",
+      "1/4 cup (1 3/4 ounces) granulated sugar, plus extra for preparing soufflé dishes",
+      "8 ounces bittersweet chocolate (up to 70% cacao), finely chopped",
+      "1 tablespoon (1/2 ounce) unbleached all-purpose flour",
+      "1/2 cup (4 ounces) whole milk",
+      "1 teaspoon vanilla extract",
+      "1/2 teaspoon instant espresso powder dissolved in 1/2 teaspoon water",
+      "Kosher salt",
+      "3 large eggs, separated",
+      "1 large egg white",
+      "Salted Caramel Sauce (recipe included)",
+      "Whipped cream, for garnish"
+    ],
+    "steps": [
+      {
+        "title": "Prepare the ramekins",
+        "instruction": "Preheat the oven to 375°F with an oven rack positioned in the lower third. Generously butter 6-ounce soufflé dishes or ramekins (including the rims), dust them with sugar, and tap out the excess."
+      },
+      {
+        "title": "Melt the chocolate",
+        "instruction": "Pour 2 inches of water into the bottom of a double boiler and bring to a rolling boil. Place the chocolate on top of the double boiler. Turn the heat off and set the chocolate over the steaming water. Stir occasionally with a silicone spatula until the chocolate is melted and smooth. Leave over the warm water until needed."
+      },
+      {
+        "title": "Make the milk mixture",
+        "instruction": "In a small saucepan set over medium heat, melt the butter. Add the flour and whisk well to remove any lumps; cook, whisking constantly, for 1 minute. Slowly pour in the milk, whisking constantly to remove any lumps. Continue whisking and bring the mixture to a boil. Cook for 1 to 2 minutes, until thickened to the consistency of thin pudding. Remove from heat and whisk in the vanilla, espresso powder, and a pinch of salt."
+      },
+      {
+        "title": "Combine with chocolate and egg yolks",
+        "instruction": "Using a silicone spatula, scrape the melted chocolate into a large bowl. Add the milk mixture and whisk to combine. Whisk in the egg yolks. Cover and keep warm."
+      },
+      {
+        "title": "Whip the egg whites",
+        "instruction": "To the clean bowl of a stand mixer fitted with a whisk attachment, whip 4 egg whites on medium speed until they form soft peaks. With the mixer running, slowly add the granulated sugar and whip to firm peaks. Using a silicone spatula, gently stir one-fourth of the egg whites into the chocolate mixture to lighten. Fold in the remaining egg whites just until there are no more white streaks showing."
+      },
+      {
+        "title": "Fill and bake",
+        "instruction": "Evenly divide the mixture between the prepared ramekins, filling them to 1/4 inch below the rim. Transfer the dishes to a baking sheet. Bake until the soufflés are set and firm to the touch in the center, 14 to 18 minutes (higher percentage chocolates will bake more quickly). Test doneness by gently shaking the baking sheet; soufflés should jiggle only slightly. If centers are too soft, quickly close the oven and bake an additional 2 to 3 minutes."
+      },
+      {
+        "title": "Serve",
+        "instruction": "Remove the soufflés from the oven and let cool slightly. Break open the tops of the soufflés and pour in salted caramel sauce, then top with a dollop of whipped cream."
+      }
+    ]
+  },
+  {
+    "title": "Salted Caramel Sauce",
+    "category": "sauces",
+    "description": "A buttery, rich salted caramel sauce that is perfect for drizzling over desserts and keeps well in the refrigerator.",
+    "meta": [
+      "Yield: 2 cups"
+    ],
+    "note": "The sauce keeps very well for at least 2 weeks in the refrigerator. It reaches pouring consistency when chilled.",
+    "ingredients": [
+      "1 cup heavy whipping cream",
+      "1/4 cup water",
+      "1 cup granulated sugar",
+      "2 tablespoons unsalted butter, cut into 1/2-inch cubes",
+      "2 tablespoons kosher salt, plus more to taste"
+    ],
+    "steps": [
+      {
+        "title": "Warm the cream",
+        "instruction": "Add the cream to a small saucepan and heat just until it begins to boil. Remove from the heat and set aside."
+      },
+      {
+        "title": "Caramelize the sugar",
+        "instruction": "Pour the sugar and water into a medium saucepan. Set the pan over medium-low heat and stir until the sugar is dissolved. Increase the heat to high and bring to a rapid boil, swirling the pan occasionally (never stir) so that the sugar cooks evenly. Cook until the caramel turns deep golden brown. Test the color by drizzling the caramel on a white plate."
+      },
+      {
+        "title": "Finish the caramel sauce",
+        "instruction": "Immediately turn off the heat and gently add the warmed cream, butter, and salt. Be careful—the mixture will rise dramatically in the pan and sputter, so you may want to wear an oven mitt on the hand holding the pan. Using a wooden spoon, carefully stir the mixture. If any bits of caramel have solidified, set the pan back over very low heat and stir gently until they melt. Cool the caramel to room temperature. Add more salt, to taste, if desired, before serving."
+      }
+    ]
   }
 ]
