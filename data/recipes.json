@@ -266,6 +266,53 @@
   {
     "title": "Cheddar Bay Biscuit Chicken Pot Pie",
     "category": "dinner",
-    "description": "A creamy chicken and vegetable filling under golden, cheesy, garlicky biscuits."
+    "description": "A creamy chicken and vegetable filling under golden, cheesy, garlicky biscuits.",
+    "ingredients": [
+      "Filling:",
+      "1 rotisserie chicken, shredded",
+      "2 cups chopped celery",
+      "2 cups chopped carrots",
+      "1 yellow onion, chopped",
+      "3 tablespoons butter",
+      "4 tablespoons flour",
+      "2 teaspoons poultry seasoning",
+      "2 cups chicken broth",
+      "1 cup heavy cream",
+      "Biscuit topping:",
+      "1 box Cheddar Bay Biscuit Mix",
+      "3/4 cup milk",
+      "1/2 cup shredded cheddar cheese",
+      "4 tablespoons butter, melted"
+    ],
+    "steps": [
+      {
+        "title": "Prep",
+        "instruction": "Heat the oven to 375°F."
+      },
+      {
+        "title": "Make the biscuit dough",
+        "instruction": "Mix the biscuit mix, milk and cheddar until no dry spots remain. Save the seasoning packet."
+      },
+      {
+        "title": "Soften the vegetables",
+        "instruction": "In a large skillet or dutch oven over medium heat, cook the celery, carrots and onion in 3 tablespoons butter until softened."
+      },
+      {
+        "title": "Thicken",
+        "instruction": "Slowly stir in the flour and poultry seasoning and cook for a couple minutes. Add the broth and cream, then simmer until the mixture is thick enough to coat a spoon."
+      },
+      {
+        "title": "Add the chicken",
+        "instruction": "Stir in the chicken. Move the filling to an oven safe casserole dish if not already in an oven safe dutch oven or skillet."
+      },
+      {
+        "title": "Top with biscuit dough and bake",
+        "instruction": "Spoon the biscuit dough on top in heaping dollops. Bake 14 to 18 minutes, until the edges bubble and the biscuits are cooked through."
+      },
+      {
+        "title": "Finish",
+        "instruction": "Mix the seasoning packet into the melted butter and brush it over the biscuits, then enjoy. "
+      }
+    ]
   }
 ]
