@@ -79,3 +79,4 @@ content:
 settings:
   content:
     merge: true
+  cache: true
