@@ -54,8 +54,13 @@ h1,h2,.brand,.slide-caption{font-family:"Playfair Display",Georgia,serif!importa
 #basket{max-width:640px;margin:0 auto 28px;padding:22px 26px;background:#fffefa;border:1px solid var(--line);border-radius:14px}#basket[hidden]{display:none}
 #basket h3{margin:14px 0 4px}#basket label{display:flex;gap:10px;padding:3px 0}
 .row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:24px}.row .pill{margin:0}
+body{background-image:repeating-linear-gradient(0deg,rgba(120,100,70,.045) 0 1px,transparent 1px 4px),repeating-linear-gradient(90deg,rgba(120,100,70,.045) 0 1px,transparent 1px 4px)}
+.tile h2{font-family:"Caveat","Bradley Hand",cursive!important;font-size:29px;font-weight:600;line-height:1.1}
+#measures{border:0;border-radius:14px;padding:24px 28px;background:#fffefa;color:#26342d;box-shadow:0 20px 60px rgba(0,0,0,.3);max-width:90vw}#measures::backdrop{background:rgba(38,52,45,.45)}
+#measures td{padding:6px 14px 6px 0;border-bottom:1px solid var(--line)}#measures .pill{margin:18px auto 0}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap">
 </head>
 <body>
 <header><div class="brand" id="brand">From My Kitchen</div><div class="tag" id="tagline">Recipes made to be shared</div></header>
@@ -73,8 +78,9 @@ Good company.</h1><p class="intro" id="intro">A growing collection of the recipe
 <button type="button" data-category="sauces" aria-pressed="false">Sauces</button>
 </nav>
 <div class="empty-state" id="empty-state"><strong>More recipes coming soon</strong>This collection is growing. Check back for something delicious!</div>
-<div class="row"><button type="button" class="pill" id="surprise">🎲 Surprise me</button><button type="button" class="pill" id="basket-open">🛒 Grocery list</button></div>
+<div class="row"><button type="button" class="pill" id="surprise">🎲 Surprise me</button><button type="button" class="pill" id="basket-open">🛒 Grocery list</button><button type="button" class="pill" onclick="document.getElementById('measures').showModal()">🥄 Measurements</button></div>
 <div id="basket" hidden></div>
+<dialog id="measures" aria-label="Measurement helper"><h2>Measurement helper</h2><table><tr><td>3 teaspoons</td><td>1 tablespoon</td></tr><tr><td>4 tablespoons</td><td>1/4 cup</td></tr><tr><td>16 tablespoons</td><td>1 cup</td></tr><tr><td>1 cup</td><td>8 fluid ounces</td></tr><tr><td>2 cups</td><td>1 pint</td></tr><tr><td>4 cups</td><td>1 quart</td></tr><tr><td>4 quarts</td><td>1 gallon</td></tr><tr><td>1 stick of butter</td><td>1/2 cup (8 tablespoons)</td></tr><tr><td>1 pound</td><td>16 ounces</td></tr></table><form method="dialog"><button class="pill">Close</button></form></dialog>
 <div class="slideshow" id="slideshow" aria-label="Photos from the kitchen" hidden></div>
 <div class="recipe-list" id="recipe-list" aria-live="polite"></div>
 </main>
