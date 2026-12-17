@@ -45,7 +45,23 @@ header{background:#536d58;border-bottom:5px solid #c7794b}header,header *{color:
 ::view-transition-old(recipe),::view-transition-new(recipe),::view-transition-old(photo),::view-transition-new(photo){animation-duration:.55s;height:100%;width:100%;object-fit:cover;object-position:top;overflow:clip}
 li.group{list-style:none;margin:16px 0 6px -1.2em;font-weight:bold;color:#a9552a}li.group:first-child{margin-top:0}
 li.check{list-style:none;margin-left:-1.2em}li.check label{display:flex;gap:10px;align-items:baseline;cursor:pointer;padding:3px 0}li.check input{accent-color:#536d58;flex:none}li.check input:checked{opacity:.8}li.check label:has(:checked){text-decoration:line-through;opacity:.55}.hint{font-size:14px;color:var(--muted)}
+h1,h2,.brand,.slide-caption{font-family:"Playfair Display",Georgia,serif!important}
+.category-nav{position:relative}.category-nav button{position:relative;z-index:1}
+.category-nav button[aria-pressed=true]{background:transparent!important;border-color:transparent!important;color:#fff!important}
+#glide{position:absolute;z-index:1;border-radius:999px;background:#c7794b;pointer-events:none;transition:all .45s cubic-bezier(.34,1.25,.64,1)}
+.category-nav button[aria-pressed=true]{z-index:2}
+[data-category=all]::before{content:"\1F3E0  "}[data-category=breakfast]::before{content:"\1F95E  "}[data-category=lunch]::before{content:"\1F96A  "}[data-category=dinner]::before{content:"\1F35D  "}[data-category=dessert]::before{content:"\1F370  "}[data-category=sides]::before{content:"\1F957  "}[data-category=sauces]::before{content:"\1FAD9  "}
+.category-nav button::before{white-space:pre}
+.recipe-list.grid{gap:34px 28px;padding-top:14px}
+.recipe.tile{background:#fff;border:0;border-radius:3px;padding:12px 12px 6px;overflow:visible;position:relative;transform:rotate(-1.5deg);box-shadow:0 8px 22px rgba(83,70,50,.2)}
+.recipe.tile:nth-child(even){transform:rotate(1.5deg)}.recipe.tile:hover,.recipe.tile:focus-visible{transform:rotate(0) translateY(-5px)}
+.tile::before{content:"";position:absolute;top:-10px;left:50%;width:80px;height:22px;margin-left:-40px;background:rgba(214,190,140,.65);transform:rotate(-3deg);z-index:1}
+.tile .body{text-align:center}
+#basket{max-width:640px;margin:0 auto 28px;padding:22px 26px;background:#fffefa;border:1px solid var(--line);border-radius:14px}#basket[hidden]{display:none}
+#basket h3{margin:14px 0 4px}#basket label{display:flex;gap:10px;padding:3px 0}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:24px}.row .pill{margin:0}
 </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap">
 </head>
 <body>
 <header><div class="brand" id="brand">From My Kitchen</div><div class="tag" id="tagline">Recipes made to be shared</div></header>
@@ -63,7 +79,8 @@ Good company.</h1><p class="intro" id="intro">A growing collection of the recipe
 <button type="button" data-category="sauces" aria-pressed="false">Sauces</button>
 </nav>
 <div class="empty-state" id="empty-state"><strong>More recipes coming soon</strong>This collection is growing. Check back for something delicious!</div>
-<button type="button" class="pill" id="surprise">🎲 Surprise me</button>
+<div class="row"><button type="button" class="pill" id="surprise">🎲 Surprise me</button><button type="button" class="pill" id="basket-open">🛒 Grocery list</button></div>
+<div id="basket" hidden></div>
 <div class="slideshow" id="slideshow" aria-label="Photos from the kitchen" hidden></div>
 <div class="recipe-list" id="recipe-list" aria-live="polite"></div>
 </main>
@@ -158,7 +175,70 @@ document.getElementById("surprise").addEventListener("click", () => {
 });
 document.querySelector(".category-nav").addEventListener("click", () => { openRecipe = null; }, true);
 search.addEventListener("input", () => { openRecipe = null; }, true);
+const nav = document.querySelector(".category-nav");
+const glide = document.createElement("span");
+glide.id = "glide";
+nav.appendChild(glide);
+function moveGlide() {
+  const b = nav.querySelector("button[aria-pressed=true]");
+  glide.style.opacity = b ? 1 : 0;
+  if (b) Object.assign(glide.style, {left: b.offsetLeft + "px", top: b.offsetTop + "px", width: b.offsetWidth + "px", height: b.offsetHeight + "px"});
+}
+addEventListener("resize", moveGlide);
+document.fonts.ready.then(moveGlide);
+const load = key => { try { return JSON.parse(localStorage.getItem(key)) || []; } catch (e) { return []; } };
+let picked = load("basket");
+const basket = document.getElementById("basket");
+const basketOpen = document.getElementById("basket-open");
+function savePicked() {
+  try { localStorage.setItem("basket", JSON.stringify(picked)); } catch (e) {}
+  basketOpen.textContent = "\uD83D\uDED2 Grocery list" + (picked.length ? " (" + picked.length + ")" : "");
+}
+function drawBasket() {
+  basket.replaceChildren();
+  const chosen = recipes.filter(r => picked.includes(r.title));
+  if (!chosen.length) { addText(basket, "p", "", "Open a recipe and tap \u201CAdd to grocery list\u201D."); return; }
+  chosen.forEach(recipe => {
+    addText(basket, "h3", "", recipe.title);
+    const have = load("have:" + recipe.title);
+    (recipe.ingredients || []).map(i => String(i).trim()).filter(i => !i.endsWith(":")).forEach(item => {
+      const label = addText(basket, "label", "", "");
+      const box = document.createElement("input");
+      box.type = "checkbox";
+      box.checked = have.includes(item);
+      box.addEventListener("change", () => {
+        const now = load("have:" + recipe.title).filter(x => x !== item);
+        if (box.checked) now.push(item);
+        try { localStorage.setItem("have:" + recipe.title, JSON.stringify(now)); } catch (e) {}
+        renderRecipes();
+      });
+      label.append(box, item);
+    });
+  });
+  const row = addText(basket, "div", "row", "");
+  row.style.margin = "18px 0 0";
+  const send = addText(row, "button", "pill", "Send list");
+  send.addEventListener("click", async () => {
+    const text = chosen.map(r => {
+      const have = load("have:" + r.title);
+      const need = (r.ingredients || []).map(i => String(i).trim()).filter(i => !i.endsWith(":") && !have.includes(i));
+      return need.length ? r.title + "\n" + need.join("\n") : "";
+    }).filter(Boolean).join("\n\n");
+    if (!text) { send.textContent = "You have everything!"; return; }
+    try {
+      if (navigator.share) await navigator.share({text});
+      else { await navigator.clipboard.writeText(text); send.textContent = "Copied!"; }
+    } catch (e) { if (e.name !== "AbortError") send.textContent = "Couldn\u2019t share. Try again"; }
+  });
+  addText(row, "button", "pill", "Clear list").addEventListener("click", () => { picked = []; savePicked(); drawBasket(); renderRecipes(); });
+}
+basketOpen.addEventListener("click", () => {
+  basket.hidden = !basket.hidden;
+  if (!basket.hidden) drawBasket();
+});
+savePicked();
 function renderRecipes() {
+  moveGlide();
   recipeList.replaceChildren();
   let visible = 0;
   const isHome = activeCategory === "all" && !search.value.trim() && !openRecipe;
@@ -239,6 +319,15 @@ function renderRecipes() {
       }
     });
     ingredientsSection.appendChild(ingredients);
+    const add = addText(ingredientsSection, "button", "pill", picked.includes(recipe.title) ? "\u2713 On your grocery list" : "+ Add to grocery list");
+    add.type = "button";
+    add.style.margin = "12px 0";
+    add.addEventListener("click", () => {
+      picked = picked.includes(recipe.title) ? picked.filter(t => t !== recipe.title) : [...picked, recipe.title];
+      savePicked();
+      add.textContent = picked.includes(recipe.title) ? "\u2713 On your grocery list" : "+ Add to grocery list";
+      if (!basket.hidden) drawBasket();
+    });
     const key = "have:" + recipe.title;
     const boxes = [...ingredients.querySelectorAll("input")];
     try {
@@ -254,7 +343,7 @@ function renderRecipes() {
       send.type = "button";
       send.style.margin = "0 0 16px";
       send.addEventListener("click", async () => {
-        const missing = boxes.filter(b => !b.checked).map(b => "- " + b.value);
+        const missing = boxes.filter(b => !b.checked).map(b => b.value);
         if (!missing.length) { send.textContent = "You have everything!"; return; }
         const text = "Grocery list: " + recipe.title + "\n" + missing.join("\n");
         try {
