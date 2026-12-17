@@ -44,6 +44,7 @@ header{background:#536d58;border-bottom:5px solid #c7794b}header,header *{color:
 ::view-transition-group(recipe),::view-transition-group(photo){animation-duration:.55s;animation-timing-function:cubic-bezier(.3,.8,.3,1)}
 ::view-transition-old(recipe),::view-transition-new(recipe),::view-transition-old(photo),::view-transition-new(photo){animation-duration:.55s;height:100%;width:100%;object-fit:cover;object-position:top;overflow:clip}
 li.group{list-style:none;margin:16px 0 6px -1.2em;font-weight:bold;color:#a9552a}li.group:first-child{margin-top:0}
+li.check{list-style:none;margin-left:-1.2em}li.check label{display:flex;gap:10px;align-items:baseline;cursor:pointer;padding:3px 0}li.check input{accent-color:#536d58;flex:none}li.check input:checked{opacity:.8}li.check label:has(:checked){text-decoration:line-through;opacity:.55}.hint{font-size:14px;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -228,9 +229,42 @@ function renderRecipes() {
     (recipe.ingredients || []).forEach(item => {
       const text = String(item).trim();
       if (text.endsWith(":")) addText(ingredients, "li", "group", text.slice(0, -1));
-      else addText(ingredients, "li", "", text);
+      else {
+        const label = document.createElement("label");
+        const box = document.createElement("input");
+        box.type = "checkbox";
+        box.value = text;
+        label.append(box, " " + text);
+        addText(ingredients, "li", "check", "").appendChild(label);
+      }
     });
     ingredientsSection.appendChild(ingredients);
+    const key = "have:" + recipe.title;
+    const boxes = [...ingredients.querySelectorAll("input")];
+    try {
+      const saved = JSON.parse(localStorage.getItem(key)) || [];
+      boxes.forEach(box => box.checked = saved.includes(box.value));
+    } catch (e) {}
+    ingredients.addEventListener("change", () => {
+      try { localStorage.setItem(key, JSON.stringify(boxes.filter(b => b.checked).map(b => b.value))); } catch (e) {}
+    });
+    if (boxes.length) {
+      addText(ingredientsSection, "p", "hint", "Check off what you already have.");
+      const send = addText(ingredientsSection, "button", "pill", "Send grocery list");
+      send.type = "button";
+      send.style.margin = "0 0 16px";
+      send.addEventListener("click", async () => {
+        const missing = boxes.filter(b => !b.checked).map(b => "- " + b.value);
+        if (!missing.length) { send.textContent = "You have everything!"; return; }
+        const text = "Grocery list: " + recipe.title + "\n" + missing.join("\n");
+        try {
+          if (navigator.share) await navigator.share({text});
+          else { await navigator.clipboard.writeText(text); send.textContent = "Copied! Paste into Notes"; }
+        } catch (e) {
+          if (e.name !== "AbortError") send.textContent = "Couldn\u2019t share. Try again";
+        }
+      });
+    }
     if (recipe.note) addText(ingredientsSection, "div", "note", recipe.note);
     const directionsSection = document.createElement("section");
     addText(directionsSection, "h3", "", "How to make it");
