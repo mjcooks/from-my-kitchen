@@ -143,6 +143,7 @@
     "category": "dinner",
     "description": "Loaded with flavor, perfectly seasoned, and even better the next day!",
     "ingredients": [
+      "Chili:",
       "3 pounds ground beef ",
       "1 28 oz can of crushed San Marzano tomatoes ",
       "1 can of black beans (rinsed and drained) ",
@@ -151,12 +152,16 @@
       "1 can of tomato paste ",
       "2 medium onions, diced ",
       "8 cloves of garlic, minced ",
+      "2.5 cups beef broth ",
+      "Seasoning:",
       "4 tbsp brown sugar ",
       "3 tbsp chili powder",
       "1 tsp cumin ",
       "4 bay leaves ",
-      "2.5 cups beef broth ",
-      "1 tsp salt "
+      "1 tsp salt ",
+      "Garnish:",
+      "Sour cream",
+      "Cheese"
     ],
     "steps": [
       {
