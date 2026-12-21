@@ -658,5 +658,112 @@
         "instruction": "Immediately turn off the heat and gently add the warmed cream, butter, and salt. Be careful—the mixture will rise dramatically in the pan and sputter, so you may want to wear an oven mitt on the hand holding the pan. Using a wooden spoon, carefully stir the mixture. If any bits of caramel have solidified, set the pan back over very low heat and stir gently until they melt. Cool the caramel to room temperature. Add more salt, to taste, if desired, before serving."
       }
     ]
+  },
+  {
+    "title": "Cream Puffs",
+    "category": "dessert",
+    "description": "Light pastry puffs made from a simple butter-and-flour dough, with a vanilla pudding and Cool Whip filling.",
+    "meta": [
+      "Makes cream puffs"
+    ],
+    "ingredients": [
+      "1 cup water",
+      "1/2 cup butter",
+      "1 cup flour",
+      "1/8 tsp salt",
+      "1 1/2 tsp vanilla",
+      "4 eggs",
+      "Filling:",
+      "2 boxes vanilla instant pudding",
+      "1 1/2 cups Cool Whip"
+    ],
+    "note": "The handwritten note says, “I use half filling for these.” For the filling, let the pudding stand for 5 minutes, then mix in 1 1/2 cups Cool Whip. The original page does not specify the liquid amount for preparing the pudding.",
+    "steps": [
+      {
+        "title": "Make the dough",
+        "instruction": "In a saucepan, combine the water and butter and bring to a boil. Vigorously stir in the flour and salt. Cook and stir over low heat for 1 minute, or until the mixture forms a ball."
+      },
+      {
+        "title": "Add the eggs",
+        "instruction": "Remove from the heat and place the dough in a bowl. Beat in the vanilla, then beat in the eggs one at a time until the mixture is smooth."
+      },
+      {
+        "title": "Shape and bake",
+        "instruction": "Drop the dough by spoonfuls onto a greased cookie sheet. Bake in a preheated 400°F oven for about 30 minutes, or until golden brown."
+      },
+      {
+        "title": "Make the filling",
+        "instruction": "Prepare the vanilla instant pudding and let stand for 5 minutes. Mix in the Cool Whip. Use the filling to fill the cooled cream puffs."
+      }
+    ]
+  },
+  {
+    "title": "Baked Clams",
+    "category": "sides",
+    "description": "Minced clams simmered with butter, onion, lemon and parsley, topped with Italian breadcrumbs and Parmesan.",
+    "ingredients": [
+      "2 cups minced clams with juice",
+      "2 tbsp lemon juice",
+      "1 medium onion, chopped fine",
+      "Parsley flakes",
+      "1/2 cup butter",
+      "1/4 tsp pepper",
+      "3/4 cup Italian breadcrumbs",
+      "Parmesan cheese, for topping"
+    ],
+    "steps": [
+      {
+        "title": "Cook the clam mixture",
+        "instruction": "Over low heat, melt the butter. Add the onion and parsley. Add the clams and lemon juice and simmer for 2 to 3 minutes."
+      },
+      {
+        "title": "Add the breadcrumbs",
+        "instruction": "Sprinkle in the pepper, then turn off the heat. Add the breadcrumbs and stir quickly."
+      },
+      {
+        "title": "Top and bake",
+        "instruction": "Put the mixture in a pan or on clam shells. Sprinkle Parmesan across the top. Bake at 350°F until the cheese melts. Serve hot."
+      }
+    ]
+  },
+  {
+    "title": "Mandel Bread",
+    "category": "dessert",
+    "description": "A twice-baked, cinnamon-scented loaf with walnuts or chocolate chips.",
+    "meta": [
+      "Makes 3 loaves"
+    ],
+    "ingredients": [
+      "2 cups flour",
+      "1 tsp baking powder",
+      "1/2 tsp cinnamon",
+      "2 large eggs",
+      "3/4 cup sugar",
+      "1 cup walnuts or chocolate chips",
+      "1 stick butter, melted",
+      "Pinch of salt"
+    ],
+    "steps": [
+      {
+        "title": "Mix the dry ingredients",
+        "instruction": "Mix the flour, baking powder and cinnamon together (not the sugar)."
+      },
+      {
+        "title": "Mix the wet ingredients",
+        "instruction": "Beat the eggs, then add the sugar, melted butter and a pinch of salt."
+      },
+      {
+        "title": "Combine and chill",
+        "instruction": "Slowly add the dry ingredients to the egg mixture, then add the walnuts or chocolate chips. Mix well and chill for 1 hour."
+      },
+      {
+        "title": "Bake the loaves",
+        "instruction": "Shape into 3 loaves. Bake at 350°F for 20 minutes."
+      },
+      {
+        "title": "Slice and bake again",
+        "instruction": "Cut into slices and bake again for 15 minutes."
+      }
+    ]
   }
 ]
