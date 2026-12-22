@@ -698,9 +698,9 @@
     ]
   },
   {
-    "title": "Baked Clams",
+    "title": "Clam Dip",
     "category": "sides",
-    "description": "Minced clams simmered with butter, onion, lemon and parsley, topped with Italian breadcrumbs and Parmesan.",
+    "description": "Minced clams simmered with butter, onion, lemon and parsley, mixed with Italian breadcrumbs and topped with Parmesan.",
     "ingredients": [
       "2 cups minced clams with juice",
       "2 tbsp lemon juice",
@@ -722,7 +722,7 @@
       },
       {
         "title": "Top and bake",
-        "instruction": "Put the mixture in a pan or on clam shells. Sprinkle Parmesan across the top. Bake at 350°F until the cheese melts. Serve hot."
+        "instruction": "Put the mixture in a pan. Sprinkle Parmesan across the top. Bake at 350°F until the cheese melts. Serve hot with Ritz crackers."
       }
     ]
   },
