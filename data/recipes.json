@@ -827,5 +827,62 @@
         "instruction": "Once completely cooled, drizzle with melted dark chocolate and sprinkle with the remaining crushed peppermint candy. Let the chocolate set before serving."
       }
     ]
+  },
+  {
+    "title": "Oatmeal Cranberry White Chocolate Chip Cookies",
+    "category": "dessert",
+    "description": "Chewy oatmeal cookies loaded with dried cranberries and white chocolate chips, with warm cinnamon and nutmeg.",
+    "meta": [
+      "Double batch",
+      "Yield: about 30 cookies",
+      "Bake at 350°F"
+    ],
+    "ingredients": [
+      "3 1/2 cups plus 4 tbsp all-purpose flour",
+      "3 cups old-fashioned rolled oats",
+      "2 tsp baking soda",
+      "1/2 tsp baking powder",
+      "1 tsp salt",
+      "2 tsp cinnamon",
+      "1/4 tsp nutmeg",
+      "1 1/2 cups (12 oz / 340 g) butter, softened",
+      "1 cup granulated sugar",
+      "1 cup packed light brown sugar",
+      "4 large eggs",
+      "4 tsp vanilla extract",
+      "2 cups dried cranberries, lightly chopped",
+      "2 cups white chocolate chips"
+    ],
+    "steps": [
+      {
+        "title": "Preheat and mix dry ingredients",
+        "instruction": "Preheat the oven to 350°F. In a mixing bowl, whisk together the flour, rolled oats, baking soda, baking powder, salt, cinnamon and nutmeg. Set aside."
+      },
+      {
+        "title": "Cream butter and sugars",
+        "instruction": "In the bowl of an electric mixer, beat together the softened butter, granulated sugar and brown sugar until light and fluffy, about 3–4 minutes."
+      },
+      {
+        "title": "Add eggs and vanilla",
+        "instruction": "Beat in the eggs one at a time, then mix in the vanilla extract."
+      },
+      {
+        "title": "Combine the dough",
+        "instruction": "Slowly add the flour mixture and mix until incorporated. Stir in the dried cranberries and white chocolate chips."
+      },
+      {
+        "title": "Scoop the cookies",
+        "instruction": "Roll the dough into balls, about 2 tablespoons per cookie, and place them on buttered cookie sheets."
+      },
+      {
+        "title": "Bake",
+        "instruction": "Bake at 350°F for about 10 minutes, until lightly golden."
+      },
+      {
+        "title": "Cool and store",
+        "instruction": "Allow the cookies to cool on the cookie sheet for several minutes before transferring them to a wire rack to cool completely. Store in an airtight container."
+      }
+    ],
+    "note": "The handwritten recipe notes specify this as a double batch yielding about 30 cookies. Another note says a yellow scoop gives about 22½ cookies from a single batch."
   }
 ]
