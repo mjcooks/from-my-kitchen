@@ -765,5 +765,67 @@
         "instruction": "Cut into slices and bake again for 15 minutes."
       }
     ]
+  },
+  {
+    "title": "Double Chocolate Peppermint Cookies",
+    "category": "dessert",
+    "description": "Soft, chewy double chocolate cookies with dark and white chocolate, crushed peppermint candy and a drizzle of melted dark chocolate.",
+    "meta": [
+      "Prep 10 min",
+      "Chill 2 hours",
+      "Bake 8–10 min",
+      "Makes 14 cookies"
+    ],
+    "ingredients": [
+      "1 cup plus 3 tbsp all-purpose flour",
+      "1/3 cup cocoa powder",
+      "1/2 tsp baking soda",
+      "1/2 tsp salt",
+      "1/2 cup unsalted butter, room temperature",
+      "1/2 cup packed light brown sugar",
+      "1/3 cup granulated sugar",
+      "1 large egg, room temperature",
+      "1 tsp pure vanilla extract",
+      "1/4 tsp pure peppermint extract",
+      "1/2 cup chopped dark chocolate",
+      "1/2 cup white chocolate chips",
+      "1/4 cup crushed peppermint candy",
+      "3 oz melted dark chocolate, for drizzling",
+      "2 tbsp crushed peppermint candy, for topping"
+    ],
+    "steps": [
+      {
+        "title": "Mix the dry ingredients",
+        "instruction": "Sift the flour, cocoa powder, baking soda and salt into a medium bowl and whisk to combine."
+      },
+      {
+        "title": "Cream the butter and sugars",
+        "instruction": "In a large bowl, mix the softened butter with the brown sugar and granulated sugar until smooth and slightly fluffy. A stand mixer with the paddle attachment or a hand mixer on medium speed for 1–2 minutes also works."
+      },
+      {
+        "title": "Add the egg and extracts",
+        "instruction": "Mix in the egg, vanilla extract and peppermint extract until smooth and well combined."
+      },
+      {
+        "title": "Finish the dough",
+        "instruction": "Add the dry ingredients and mix on low until mostly combined. Add the chopped dark chocolate, white chocolate chips and 1/4 cup crushed peppermint candy. Fold until evenly distributed."
+      },
+      {
+        "title": "Chill the dough",
+        "instruction": "Cover the bowl with plastic wrap and refrigerate for 2 hours. Chilling helps the cookies stay thicker and chewier. If the dough is very firm afterward, let it sit at room temperature for about 15 minutes."
+      },
+      {
+        "title": "Prepare and portion",
+        "instruction": "Preheat the oven to 350°F and line two large baking sheets with parchment paper. Scoop the dough into portions, roll into smooth balls, place at least 2 inches apart and flatten slightly with your palm."
+      },
+      {
+        "title": "Bake the cookies",
+        "instruction": "Bake for 8–10 minutes. Let the cookies cool on the baking sheets for 2 minutes, then transfer them to a wire rack to finish cooling."
+      },
+      {
+        "title": "Decorate",
+        "instruction": "Once completely cooled, drizzle with melted dark chocolate and sprinkle with the remaining crushed peppermint candy. Let the chocolate set before serving."
+      }
+    ]
   }
 ]
