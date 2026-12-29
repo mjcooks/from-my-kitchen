@@ -884,5 +884,76 @@
       }
     ],
     "note": "The handwritten recipe notes specify this as a double batch yielding about 30 cookies. Another note says a yellow scoop gives about 22½ cookies from a single batch."
+  },
+  {
+    "title": "Teriyaki Salmon Rice Bowls",
+    "category": "entrees",
+    "description": "Glazed salmon over sushi-style rice with avocado, sesame cucumber salad, nori, and a drizzle of spicy mayo.",
+    "meta": [
+      "Salmon",
+      "Sushi-style rice",
+      "Makes 2–3 bowls"
+    ],
+    "ingredients": [
+      "Salmon:",
+      "2–3 salmon fillets (about 1 to 1 1/4 pounds total), skin removed",
+      "2 tablespoons soy sauce",
+      "2 tablespoons teriyaki sauce",
+      "1 tablespoon honey or brown sugar",
+      "1 teaspoon sesame oil",
+      "1 garlic clove, minced",
+      "1/2 teaspoon freshly grated ginger (optional)",
+      "Rice and toppings:",
+      "1 1/2 cups uncooked sushi rice or short-grain white rice",
+      "2 tablespoons rice vinegar",
+      "1 teaspoon sugar",
+      "1/2 teaspoon salt",
+      "1 avocado, sliced",
+      "1 cucumber, chopped or thinly sliced",
+      "1 teaspoon soy sauce",
+      "1 teaspoon rice vinegar",
+      "1 teaspoon sesame oil",
+      "1 teaspoon sesame seeds, plus more for garnish",
+      "Roasted seaweed sheets (nori), cut or left whole",
+      "Spicy mayo:",
+      "1/4 cup mayonnaise",
+      "1–2 teaspoons sriracha, to taste",
+      "A squeeze of lime juice (optional)"
+    ],
+    "note": "This is a best-guess version based on the photo. Adjust the teriyaki glaze and spicy mayo to taste; the cucumber salad can be made ahead and chilled.",
+    "steps": [
+      {
+        "title": "Cook the rice",
+        "instruction": "Rinse the rice under cold water until the water runs mostly clear. Cook according to the package directions. While warm, gently fold in the rice vinegar, sugar, and salt. Keep covered."
+      },
+      {
+        "title": "Make the teriyaki glaze",
+        "instruction": "Whisk together the soy sauce, teriyaki sauce, honey or brown sugar, sesame oil, garlic, and ginger."
+      },
+      {
+        "title": "Prepare the cucumber salad",
+        "instruction": "Toss the cucumber with the soy sauce, rice vinegar, sesame oil, and sesame seeds. Set aside while you cook the salmon."
+      },
+      {
+        "title": "Mix the spicy mayo",
+        "instruction": "Stir the mayonnaise and sriracha together until smooth. Add a small squeeze of lime if desired. Transfer to a squeeze bottle or set aside for drizzling."
+      },
+      {
+        "title": "Cook the salmon",
+        "instruction": "Pat the salmon dry and season lightly with pepper. Heat a little neutral oil in a skillet over medium-high heat. Sear the salmon until browned and nearly cooked through, about 3–5 minutes per side depending on thickness."
+      },
+      {
+        "title": "Glaze the salmon",
+        "instruction": "Lower the heat to medium-low. Pour the teriyaki mixture into the pan and turn the salmon to coat. Simmer briefly, spooning the glossy glaze over the fish, until the salmon flakes easily and reaches 145°F in the thickest part."
+      },
+      {
+        "title": "Build the bowls",
+        "instruction": "Divide the rice among bowls. Add the cucumber salad and sliced avocado. Place a salmon fillet on top of each bowl."
+      },
+      {
+        "title": "Finish and serve",
+        "instruction": "Drizzle the spicy mayo over the salmon and rice. Sprinkle with sesame seeds and serve with roasted nori sheets on the side for scooping or wrapping."
+      }
+    ]
   }
 ]
