@@ -887,7 +887,7 @@
   },
   {
     "title": "Teriyaki Salmon Rice Bowls",
-    "category": "entrees",
+    "category": "dinner",
     "description": "Glazed salmon over sushi-style rice with avocado, sesame cucumber salad, nori, and a drizzle of spicy mayo.",
     "meta": [
       "Salmon",
@@ -897,12 +897,7 @@
     "ingredients": [
       "Salmon:",
       "2–3 salmon fillets (about 1 to 1 1/4 pounds total), skin removed",
-      "2 tablespoons soy sauce",
-      "2 tablespoons teriyaki sauce",
-      "1 tablespoon honey or brown sugar",
-      "1 teaspoon sesame oil",
-      "1 garlic clove, minced",
-      "1/2 teaspoon freshly grated ginger (optional)",
+      "Premade teriyaki sauce, enough to coat the salmon",
       "Rice and toppings:",
       "1 1/2 cups uncooked sushi rice or short-grain white rice",
       "2 tablespoons rice vinegar",
@@ -921,7 +916,7 @@
       "1–2 teaspoons sriracha, to taste",
       "A squeeze of lime juice (optional)"
     ],
-    "note": "This is a best-guess version based on the photo. The cucumber salad includes shredded carrot; adjust the teriyaki glaze and spicy mayo to taste.",
+    "note": "This is a best-guess version based on the photo. The salmon uses premade teriyaki sauce, and the cucumber salad includes shredded carrot.",
     "steps": [
       {
         "title": "Cook the rice",
@@ -929,7 +924,7 @@
       },
       {
         "title": "Make the teriyaki glaze",
-        "instruction": "Whisk together the soy sauce, teriyaki sauce, honey or brown sugar, sesame oil, garlic, and ginger."
+        "instruction": "Pour the premade teriyaki sauce into a small bowl so it is ready to use."
       },
       {
         "title": "Prepare the cucumber salad",
@@ -945,7 +940,7 @@
       },
       {
         "title": "Glaze the salmon",
-        "instruction": "Lower the heat to medium-low. Pour the teriyaki mixture into the pan and turn the salmon to coat. Simmer briefly, spooning the glossy glaze over the fish, until the salmon flakes easily and reaches 145°F in the thickest part."
+        "instruction": "When the salmon is nearly cooked through, lower the heat and brush or spoon premade teriyaki sauce over the fillets. Let it warm and turn glossy, spooning a little more over the top. Cook until the salmon flakes easily and reaches 145°F in the thickest part."
       },
       {
         "title": "Build the bowls",
